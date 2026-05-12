@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faith Over Fear | Faith-Based Soccer Training · Bay Area</title>
+  <meta name="description" content="Faith-based personal soccer training in the Bay Area. Train your game. Strengthen your mind. Glorify God in all that you do. — Colossians 3:23" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;800;900&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <!-- Calendly CSS -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #060606;
+      --off-black: #0d0d0d;
+      --near-black: #1a1a1a;
+      --dark-gray: #2a2a2a;
+      --mid-gray: #555;
+      --light-gray: #999;
+      --off-white: #f7f5f2;
+      --white: #ffffff;
+      --accent: #c9a84c;
+      --accent-light: #e8c96a;
+      --accent-dim: #7a6230;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Barlow Condensed', sans-serif;
+      background: var(--off-white);
+      color: var(--black);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--black);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 32px;
+      height: 60px;
+      border-bottom: 1px solid var(--near-black);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .nav-logo-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .nav-logo-mark svg { width: 26px; height: 26px; }
+
+    .nav-logo-text {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 20px;
+      color: var(--white);
+      letter-spacing: 0.08em;
+      line-height: 1;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      color: var(--mid-gray);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent);
+      color: var(--black);
+      padding: 8px 20px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .nav-cta:hover { background: var(--accent-light); }
+
+    .nav-hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
+    .nav-hamburger span { width: 22px; height: 1.5px; background: var(--white); display: block; }
+
+    /* ── HERO ── */
+    .hero {
+      background: #060606;
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 50% 0%, rgba(201,168,76,0.05) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 900px;
+      padding: 80px 32px 100px;
+    }
+
+    .hero-headline {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(80px, 15vw, 148px);
+      line-height: 0.88;
+      letter-spacing: 0.04em;
+      margin-bottom: 36px;
+      color: var(--white);
+      display: block;
+    }
+
+    .hero-word-wrapper {
+      display: block;
+      overflow: hidden;
+    }
+
+    .hero-word {
+      display: block;
+      transform: translateY(110%);
+      transition: transform 0.9s cubic-bezier(.16,1,.3,1);
+    }
+
+    .hero-word.in { transform: translateY(0); }
+
+    .hero-word-gold { color: #c9a84c; }
+
+    .hero-gold-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 3px;
+      width: 0;
+      background: #c9a84c;
+      transition: width 1s cubic-bezier(.16,1,.3,1) 1.5s;
+      z-index: 3;
+    }
+
+    .hero-gold-bar.in { width: 100%; }
+
+    .hero-verse-corner {
+      position: absolute;
+      bottom: 20px;
+      right: 28px;
+      font-family: 'EB Garamond', serif;
+      font-style: italic;
+      font-size: 12px;
+      color: #3a3a3a;
+      text-align: right;
+      max-width: 240px;
+      line-height: 1.5;
+      z-index: 2;
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      color: #555;
+      max-width: 420px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+      font-weight: 300;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--black);
+      padding: 13px 28px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover { background: var(--accent-light); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      padding: 13px 28px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 400;
+      text-decoration: none;
+      border: 1px solid var(--dark-gray);
+      transition: border-color 0.2s;
+      display: inline-block;
+    }
+
+    .btn-outline:hover { border-color: #555; }
+
+    /* ── STATS BAR ── */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #0f0f0f;
+      border-bottom: 1px solid var(--near-black);
+    }
+
+    .stat {
+      padding: 22px 16px;
+      text-align: center;
+      border-right: 1px solid var(--near-black);
+    }
+
+    .stat:last-child { border-right: none; }
+
+    .stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 10px;
+      color: #444;
+      margin-top: 4px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* ── SECTION BASE ── */
+    section {
+      padding: 64px 32px;
+      border-bottom: 1px solid #e8e5e0;
+    }
+
+    .section-tag {
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      color: var(--light-gray);
+      text-transform: uppercase;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    section h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1;
+      letter-spacing: 0.03em;
+      margin-bottom: 14px;
+      color: var(--black);
+    }
+
+    section > p {
+      font-size: 15px;
+      color: #666;
+      max-width: 520px;
+      line-height: 1.7;
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+
+    /* ── PILLARS ── */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .pillar {
+      background: var(--white);
+      border: 1px solid #eae7e2;
+      border-radius: 12px;
+      padding: 24px 20px;
+      transition: border-color 0.2s;
+    }
+
+    .pillar:hover { border-color: #ccc; }
+
+    .pillar-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--black);
+      margin-bottom: 16px;
+    }
+
+    .pillar h3 {
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: var(--black);
+    }
+
+    .pillar p {
+      font-size: 13px;
+      color: #888;
+      line-height: 1.6;
+      font-weight: 300;
+    }
+
+    /* ── PROGRAMS ── */
+    .programs-section {
+      background: #f0ede8;
+    }
+
+    .programs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .program-card {
+      background: var(--white);
+      border: 1px solid #e0ddd8;
+      border-radius: 12px;
+      padding: 24px 22px;
+      transition: transform 0.2s;
+    }
+
+    .program-card:hover { transform: translateY(-2px); border-color: var(--accent-dim); }
+
+    .program-card.featured {
+      background: var(--black);
+      border-color: var(--accent);
+    }
+
+    .program-badge {
+      font-size: 10px;
+      background: #f0ede8;
+      color: #666;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-weight: 500;
+      display: inline-block;
+      margin-bottom: 14px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .program-card.featured .program-badge {
+      background: var(--accent);
+      color: #000;
+    }
+
+    .program-card h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 4px;
+      color: var(--black);
+    }
+
+    .program-card.featured h3 { color: var(--white); }
+
+    .program-price {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 36px;
+      letter-spacing: 0.03em;
+      line-height: 1;
+      margin: 12px 0 2px;
+      color: var(--accent);
+    }
+
+    .program-card.featured .program-price { color: var(--accent); }
+
+    .program-period {
+      font-size: 12px;
+      color: #aaa;
+      margin-bottom: 18px;
+      font-weight: 300;
+    }
+
+    .program-card.featured .program-period { color: #555; }
+
+    .program-features {
+      list-style: none;
+      border-top: 1px solid #f0ede8;
+      padding-top: 16px;
+    }
+
+    .program-card.featured .program-features { border-color: var(--near-black); }
+
+    .program-features li {
+      font-size: 13px;
+      color: #777;
+      padding: 5px 0 5px 16px;
+      position: relative;
+      font-weight: 300;
+    }
+
+    .program-card.featured .program-features li { color: #666; }
+
+    .program-features li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .program-card.featured .program-features li::before { background: var(--accent); }
+
+    /* ── BOOKING ── */
+    .booking-section {
+      background: var(--black);
+      border-bottom: none;
+    }
+
+    .booking-section .section-tag { color: #444; }
+
+    .booking-section h2 { color: var(--white); }
+
+    .booking-section > p { color: #555; }
+
+    .calendly-wrapper {
+      background: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      min-height: 700px;
+    }
+
+    /* ── QUOTE ── */
+    .quote-section {
+      background: #c9a84c;
+      text-align: center;
+      padding: 72px 32px;
+      border-bottom: none;
+    }
+
+    .quote-section blockquote {
+      font-family: 'EB Garamond', serif;
+      font-size: clamp(20px, 3vw, 28px);
+      color: #000;
+      line-height: 1.55;
+      max-width: 600px;
+      margin: 0 auto 16px;
+      font-style: italic;
+    }
+
+    .quote-section cite {
+      font-size: 11px;
+      color: #6a5020;
+      font-style: normal;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    /* ── EMAIL ── */
+    .email-section { background: var(--off-white); }
+
+    .email-form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 480px;
+    }
+
+    .email-form input {
+      flex: 1;
+      min-width: 200px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      background: var(--white);
+      font-size: 14px;
+      color: var(--black);
+      font-family: 'DM Sans', sans-serif;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .email-form input:focus { border-color: #999; }
+
+    .email-form button {
+      background: var(--black);
+      color: var(--white);
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+      transition: opacity 0.2s;
+    }
+
+    .email-form button:hover { opacity: 0.8; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--black);
+      padding: 36px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      color: #333;
+      letter-spacing: 0.08em;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      font-size: 12px;
+      color: #444;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: #888; }
+
+    .footer-copy {
+      font-size: 12px;
+      color: #333;
+      font-weight: 300;
+    }
+
+    /* ── MOBILE ── */
+    @media (max-width: 640px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .nav-hamburger { display: flex; }
+
+      .hero-content { padding: 60px 20px 80px; }
+      .hero-verse-corner { display: none; }
+      section { padding: 48px 20px; }
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .stat:nth-child(2) { border-right: none; }
+      .stat:nth-child(3) { border-top: 1px solid var(--near-black); }
+      footer { flex-direction: column; align-items: flex-start; gap: 16px; padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-mark">
+        <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="13" cy="13" r="12" stroke="#0a0a0a" stroke-width="1.5"/>
+          <text x="13" y="10.5" text-anchor="middle" font-size="6" font-weight="800" fill="#0a0a0a" font-family="sans-serif">FAITH</text>
+          <line x1="4" y1="13" x2="22" y2="13" stroke="#0a0a0a" stroke-width="1.2"/>
+          <text x="13" y="12.5" text-anchor="middle" font-size="4.5" fill="#0a0a0a" font-family="sans-serif">Over</text>
+          <text x="13" y="19" text-anchor="middle" font-size="6" font-weight="800" fill="#0a0a0a" font-family="sans-serif">FEAR</text>
+        </svg>
+      </div>
+      <span class="nav-logo-text">Faith Over Fear</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#training">Training</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#book">Book</a></li>
+      <li><a href="#connect">Connect</a></li>
+    </ul>
+    <a href="#book" class="nav-cta">Book a session</a>
+    <div class="nav-hamburger" onclick="document.querySelector('.nav-links').style.display = document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex'">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" style="border-bottom:none;">
+    <canvas id="heroCanvas" style="position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;"></canvas>
+    <div class="hero-content">
+      <h1 class="hero-headline">
+        <span class="hero-word-wrapper"><span class="hero-word" id="hw1">FAITH.</span></span>
+        <span class="hero-word-wrapper"><span class="hero-word" id="hw2">OVER.</span></span>
+        <span class="hero-word-wrapper"><span class="hero-word hero-word-gold" id="hw3">FEAR.</span></span>
+      </h1>
+      <p class="hero-sub">On-field development rooted in purpose. Train your game. Strengthen your mind. Glorify God in everything you do.</p>
+      <div class="hero-btns">
+        <a href="#book" class="btn-primary">Book a session</a>
+        <a href="https://instagram.com/faithoverfears.training" target="_blank" class="btn-outline">@faithoverfears.training</a>
+      </div>
+    </div>
+    <div class="hero-gold-bar" id="heroGoldBar"></div>
+    <div class="hero-verse-corner">Colossians 3:23 &mdash; <em>Glorify God in all that you do.</em></div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat"><div class="stat-num">2,871</div><div class="stat-label">Followers</div></div>
+    <div class="stat"><div class="stat-num">147+</div><div class="stat-label">Posts</div></div>
+    <div class="stat"><div class="stat-num">Bay Area</div><div class="stat-label">Location</div></div>
+    <div class="stat"><div class="stat-num">All Levels</div><div class="stat-label">Welcome</div></div>
+  </div>
+
+  <!-- VIDEO -->
+  <section class="video-section" style="background:#000;border-bottom:1px solid #1a1a1a;padding:64px 32px;">
+    <div class="section-tag" style="color:#444;">The vision</div>
+    <h2 style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,5vw,48px);line-height:1;letter-spacing:0.03em;margin-bottom:28px;">See What We Build.</h2>
+    <video
+      controls
+      playsinline
+      style="display:block;width:100%;max-width:75%;margin:0 auto;border-radius:6px;background:#000;"
+    >
+      <source src="FaithOverFear-FINAL.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training">
+    <div class="section-tag">What we build</div>
+    <h2>Train the Player.<br>Grow the Person.</h2>
+    <p>Faith Over Fear is faith-based personal soccer training for players who want more than just reps. We develop skill, discipline, and the spiritual foundation to compete at your best.</p>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-dot"></div>
+        <h3>Technical skill</h3>
+        <p>Ball control, finishing, positioning — drills built for real game situations at any level.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-dot"></div>
+        <h3>Mindset &amp; faith</h3>
+        <p>Weekly messages rooted in scripture. Compete with purpose, not just pressure.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-dot"></div>
+        <h3>All positions</h3>
+        <p>GK to attacker — position-specific training for every role on the pitch.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-dot"></div>
+        <h3>All levels</h3>
+        <p>Beginners to MLS Next players. We meet you where you are and push you forward.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" class="programs-section">
+    <div class="section-tag">Programs</div>
+    <h2>Choose Your Training</h2>
+    <p>Private, group, and monthly programs available. Select a session below and book instantly through Calendly — no DMs needed.</p>
+    <div class="programs">
+      <div class="program-card">
+        <h3>Private session</h3>
+        <div class="program-price">$65</div>
+        <div class="program-period">per session &middot; 1-on-1</div>
+        <ul class="program-features">
+          <li>Personalized drill plan</li>
+          <li>Position-specific focus</li>
+          <li>Flexible scheduling</li>
+          <li>Video feedback available</li>
+        </ul>
+      </div>
+      <div class="program-card featured">
+        <div class="program-badge">Most popular</div>
+        <h3>Monthly program</h3>
+        <div class="program-price">$200</div>
+        <div class="program-period">per month &middot; 4 sessions</div>
+        <ul class="program-features">
+          <li>Weekly training sessions</li>
+          <li>Mindset check-ins</li>
+          <li>Message of the week</li>
+          <li>Progress tracking</li>
+          <li>Direct messaging access</li>
+        </ul>
+      </div>
+      <div class="program-card">
+        <h3>Group training</h3>
+        <div class="program-price">$30</div>
+        <div class="program-period">per player &middot; small groups</div>
+        <ul class="program-features">
+          <li>Competitive drills</li>
+          <li>Team dynamics</li>
+          <li>Game-speed reps</li>
+          <li>Groups of 4–8 players</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book" class="booking-section">
+    <div class="section-tag">Ready to start</div>
+    <h2>Book Your First Session</h2>
+    <p>Pick a time that works for you — no DMs needed. Sessions confirmed instantly.</p>
+    <div style="border-left:3px solid #c9a84c;background:#111;padding:16px 20px;border-radius:4px;margin-bottom:28px;max-width:600px;">
+      <p style="font-size:14px;color:#999;line-height:1.6;margin:0;"><strong style="color:#c9a84c;">Payment first, spot confirmed second.</strong> Send payment via Zelle to lock in your session. Your booking is not confirmed until payment is received. Include your name in the memo.</p>
+    </div>
+    <div class="calendly-wrapper">
+      <!-- REPLACE the URL below with the real Calendly link once he sets it up -->
+      <div class="calendly-inline-widget" data-url="https://calendly.com/faithoverfears/private-session" style="min-width:320px;height:700px;"></div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-section" style="border-bottom:none;">
+    <blockquote>"Whatever you do, work at it with all your heart, as working for the Lord, not for human masters."</blockquote>
+    <cite>Colossians 3:23</cite>
+  </section>
+
+  <!-- EMAIL -->
+  <section id="connect" class="email-section">
+    <div class="section-tag">Stay connected</div>
+    <h2>Join the Community</h2>
+    <p>Get the message of the week, training tips, and early access to new programs — straight to your inbox.</p>
+    <div class="email-form">
+      <input type="email" placeholder="your@email.com" />
+      <button type="submit">Join for free</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Faith Over Fear &middot; Bay Area</div>
+    <ul class="footer-links">
+      <li><a href="https://instagram.com/faithoverfears.training" target="_blank">Instagram</a></li>
+      <li><a href="#book">Book a session</a></li>
+      <li><a href="#connect">Contact</a></li>
+    </ul>
+    <div class="footer-copy">Training the player. Building the person.</div>
+  </footer>
+
+  <!-- Calendly JS -->
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+  <!-- Hero canvas animation -->
+  <script>
+    (function () {
+      const canvas = document.getElementById('heroCanvas');
+      const ctx = canvas.getContext('2d');
+      const G = [201, 168, 76];
+
+      let W, H;
+      let shards = [], bolts = [], particles = [], rings = [], streaks = [];
+      let time = 0, flashAlpha = 0;
+      let smX = 0, smY = 0, tgX = 0, tgY = 0;
+      const heroContent = document.querySelector('.hero-content');
+
+      function rand(a, b) { return a + Math.random() * (b - a); }
+
+      // ── RESIZE ──
+      function resize() {
+        const hero = canvas.parentElement;
+        W = canvas.width = hero.offsetWidth;
+        H = canvas.height = hero.offsetHeight;
+        shards = Array.from({ length: 30 }, makeShard);
+      }
+
+      // ── MOUSE PARALLAX ──
+      document.addEventListener('mousemove', e => {
+        const r = canvas.parentElement.getBoundingClientRect();
+        if (e.clientY >= r.top && e.clientY <= r.bottom) {
+          tgX = ((e.clientX - r.left) / W - 0.5) * 16;
+          tgY = ((e.clientY - r.top)  / H - 0.5) * 8;
+        }
+      });
+
+      // ── SHARDS ──
+      function polyLen(pts) {
+        return pts.reduce((s, p, i) => {
+          const n = pts[(i + 1) % pts.length];
+          return s + Math.hypot(n[0] - p[0], n[1] - p[1]);
+        }, 0);
+      }
+
+      function makeShard() {
+        const cx = rand(0, W), cy = rand(0, H);
+        const r = rand(25, 120), sides = Math.round(rand(3, 6));
+        const ao = rand(0, Math.PI * 2);
+        const pts = Array.from({ length: sides }, (_, i) => {
+          const a = ao + (i / sides) * Math.PI * 2;
+          return [cx + Math.cos(a) * r * rand(0.5, 1.0),
+                  cy + Math.sin(a) * r * rand(0.5, 1.0)];
+        });
+        const totalLen = polyLen(pts);
+        const peak = rand(0.10, 0.24);
+        return {
+          pts, totalLen, drawn: 0,
+          speed: rand(totalLen * 0.008, totalLen * 0.024),
+          delay: rand(0, 2800),
+          holdTimer: 0, holdDuration: rand(500, 1800),
+          alpha: peak, peakAlpha: peak,
+          fadeSpeed: rand(0.004, 0.013),
+          phase: 'waiting', restTimer: 0, restDuration: rand(300, 1600),
+        };
+      }
+
+      function drawShard(pts, progress, alpha) {
+        const total = polyLen(pts);
+        let target = total * progress;
+        ctx.beginPath();
+        ctx.moveTo(pts[0][0], pts[0][1]);
+        for (let i = 0; i < pts.length; i++) {
+          const a = pts[i], b = pts[(i + 1) % pts.length];
+          const seg = Math.hypot(b[0] - a[0], b[1] - a[1]);
+          if (target <= 0) break;
+          if (seg <= target) { ctx.lineTo(b[0], b[1]); target -= seg; }
+          else {
+            const t = target / seg;
+            ctx.lineTo(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t);
+            target = 0;
+          }
+        }
+        ctx.strokeStyle = `rgba(${G},${alpha})`;
+        ctx.lineWidth = 0.8;
+        ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+        ctx.stroke();
+      }
+
+      // ── PARTICLES ──
+      function emitSparks(x, y, count) {
+        for (let i = 0; i < count; i++) {
+          const ang = rand(0, Math.PI * 2);
+          const spd = rand(1.5, 7);
+          particles.push({
+            x, y,
+            vx: Math.cos(ang) * spd,
+            vy: Math.sin(ang) * spd - rand(0, 2.5),
+            alpha: rand(0.5, 1.0),
+            fadeSpeed: rand(0.018, 0.055),
+            size: rand(0.8, 2.8),
+          });
+        }
+      }
+
+      // ── RINGS ──
+      function emitRing(x, y, speed) {
+        rings.push({ x, y, r: 0, growSpeed: speed || rand(6, 11), alpha: 0.55, fadeSpeed: 0.009 });
+      }
+
+      // ── STREAKS ──
+      function spawnStreak() {
+        const goRight = Math.random() < 0.5;
+        streaks.push({
+          x:  goRight ? rand(-160, -60) : W + rand(60, 160),
+          y:  rand(H * 0.05, H * 0.95),
+          vx: goRight ? rand(12, 22) : -rand(12, 22),
+          len: rand(70, 200),
+          alpha: rand(0.07, 0.20),
+          fadeSpeed: rand(0.007, 0.018),
+        });
+        setTimeout(spawnStreak, rand(700, 2200));
+      }
+
+      // ── LIGHTNING ──
+      function boltSegs(x1, y1, x2, y2, depth) {
+        if (depth === 0 || Math.hypot(x2 - x1, y2 - y1) < 4) return [[x1, y1, x2, y2]];
+        const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy);
+        const disp = (Math.random() - 0.5) * len * 0.46;
+        const nx = -dy / len, ny = dx / len;
+        const mx = (x1 + x2) / 2 + nx * disp, my = (y1 + y2) / 2 + ny * disp;
+        const segs = [
+          ...boltSegs(x1, y1, mx, my, depth - 1),
+          ...boltSegs(mx, my, x2, y2, depth - 1),
+        ];
+        if (depth >= 3 && Math.random() < 0.40) {
+          const bLen = len * rand(0.3, 0.65);
+          const ba = Math.atan2(dy, dx) + (Math.random() - 0.5) * 1.3;
+          segs.push(...boltSegs(mx, my, mx + Math.cos(ba) * bLen, my + Math.sin(ba) * bLen, Math.max(0, depth - 3)));
+        }
+        return segs;
+      }
+
+      function makeBolt(x1, y1, x2, y2) {
+        return {
+          segs: boltSegs(x1, y1, x2, y2, 7),
+          x2, y2,
+          drawProgress: 0, drawSpeed: rand(0.18, 0.42),
+          alpha: rand(0.55, 0.85),
+          holdTimer: rand(50, 130), fadeSpeed: rand(0.028, 0.065),
+          phase: 'drawing',
+        };
+      }
+
+      function fireBurst(count) {
+        for (let i = 0; i < (count || 3); i++) {
+          let x1, y1;
+          const e = Math.random();
+          if (e < 0.4)      { x1 = rand(W * 0.1, W * 0.9); y1 = 0; }
+          else if (e < 0.7) { x1 = 0; y1 = rand(0, H * 0.7); }
+          else               { x1 = W; y1 = rand(0, H * 0.7); }
+          bolts.push(makeBolt(x1, y1,
+            W / 2 + rand(-W * 0.3, W * 0.3),
+            H / 2 + rand(-H * 0.3, H * 0.3)));
+        }
+      }
+
+      function drawBolt(b) {
+        const visible = Math.ceil(b.drawProgress * b.segs.length);
+        // Core line
+        ctx.lineWidth = 1.2; ctx.lineCap = 'round';
+        ctx.strokeStyle = `rgba(${G},${b.alpha})`;
+        ctx.beginPath();
+        for (let i = 0; i < Math.min(visible, b.segs.length); i++) {
+          ctx.moveTo(b.segs[i][0], b.segs[i][1]);
+          ctx.lineTo(b.segs[i][2], b.segs[i][3]);
+        }
+        ctx.stroke();
+        // Soft glow halo
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = `rgba(${G},${b.alpha * 0.14})`;
+        ctx.beginPath();
+        for (let i = 0; i < Math.min(visible, b.segs.length); i++) {
+          ctx.moveTo(b.segs[i][0], b.segs[i][1]);
+          ctx.lineTo(b.segs[i][2], b.segs[i][3]);
+        }
+        ctx.stroke();
+      }
+
+      // ── SLAM FX ──
+      function slamFX() {
+        emitRing(W / 2, H * 0.42, rand(7, 12));
+        emitRing(W / 2, H * 0.42, rand(4, 7));
+        emitSparks(W / 2, H * 0.42, 32);
+        flashAlpha = 0.11;
+        fireBurst(5);
+      }
+
+      // ── TICK ──
+      let last = null;
+      function tick(ts) {
+        if (!last) last = ts;
+        const dt = Math.min(ts - last, 50);
+        last = ts;
+        time += dt;
+        ctx.clearRect(0, 0, W, H);
+
+        // Breathing center glow
+        const pulse = 0.5 + 0.5 * Math.sin(time / 950);
+        const grd = ctx.createRadialGradient(W / 2, H * 0.44, 0, W / 2, H * 0.44, W * 0.58);
+        grd.addColorStop(0, `rgba(${G},${0.08 * pulse})`);
+        grd.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = grd;
+        ctx.fillRect(0, 0, W, H);
+
+        // Flash on slam
+        if (flashAlpha > 0) {
+          ctx.fillStyle = `rgba(${G},${flashAlpha})`;
+          ctx.fillRect(0, 0, W, H);
+          flashAlpha = Math.max(0, flashAlpha - 0.007 * (dt / 16));
+        }
+
+        // Shards
+        shards.forEach(s => {
+          if (s.phase === 'waiting') {
+            s.delay -= dt;
+            if (s.delay <= 0) s.phase = 'drawing';
+          } else if (s.phase === 'drawing') {
+            s.drawn = Math.min(s.drawn + s.speed * (dt / 16), s.totalLen);
+            drawShard(s.pts, s.drawn / s.totalLen, s.alpha);
+            if (s.drawn >= s.totalLen) { s.phase = 'holding'; s.holdTimer = s.holdDuration; }
+          } else if (s.phase === 'holding') {
+            drawShard(s.pts, 1, s.alpha);
+            s.holdTimer -= dt;
+            if (s.holdTimer <= 0) s.phase = 'fading';
+          } else if (s.phase === 'fading') {
+            s.alpha = Math.max(0, s.alpha - s.fadeSpeed * (dt / 16));
+            drawShard(s.pts, 1, s.alpha);
+            if (s.alpha <= 0) { s.phase = 'resting'; s.restTimer = s.restDuration; }
+          } else if (s.phase === 'resting') {
+            s.restTimer -= dt;
+            if (s.restTimer <= 0) { const f = makeShard(); f.phase = 'drawing'; Object.assign(s, f); }
+          }
+        });
+
+        // Shockwave rings
+        for (let i = rings.length - 1; i >= 0; i--) {
+          const r = rings[i];
+          r.r += r.growSpeed * (dt / 16);
+          r.alpha = Math.max(0, r.alpha - r.fadeSpeed * (dt / 16));
+          ctx.beginPath();
+          ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(${G},${r.alpha})`;
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+          if (r.alpha <= 0) rings.splice(i, 1);
+        }
+
+        // Bolts
+        for (let i = bolts.length - 1; i >= 0; i--) {
+          const b = bolts[i];
+          if (b.phase === 'drawing') {
+            b.drawProgress = Math.min(1, b.drawProgress + b.drawSpeed * (dt / 16));
+            drawBolt(b);
+            if (b.drawProgress >= 1) {
+              b.phase = 'holding';
+              emitSparks(b.x2, b.y2, 14);
+            }
+          } else if (b.phase === 'holding') {
+            drawBolt(b);
+            b.holdTimer -= dt;
+            if (b.holdTimer <= 0) b.phase = 'fading';
+          } else if (b.phase === 'fading') {
+            b.alpha = Math.max(0, b.alpha - b.fadeSpeed * (dt / 16));
+            drawBolt(b);
+            if (b.alpha <= 0) bolts.splice(i, 1);
+          }
+        }
+
+        // Spark particles
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.x += p.vx * (dt / 16);
+          p.y += p.vy * (dt / 16);
+          p.vy += 0.13 * (dt / 16);
+          p.vx *= 0.97;
+          p.alpha = Math.max(0, p.alpha - p.fadeSpeed * (dt / 16));
+          if (p.alpha <= 0) { particles.splice(i, 1); continue; }
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${G},${p.alpha})`;
+          ctx.fill();
+        }
+
+        // Streaks
+        for (let i = streaks.length - 1; i >= 0; i--) {
+          const s = streaks[i];
+          s.x += s.vx * (dt / 16);
+          s.alpha = Math.max(0, s.alpha - s.fadeSpeed * (dt / 16));
+          const ex = s.x + (s.vx > 0 ? -s.len : s.len);
+          const sg = ctx.createLinearGradient(s.x, s.y, ex, s.y);
+          sg.addColorStop(0, `rgba(${G},${s.alpha})`);
+          sg.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.beginPath();
+          ctx.moveTo(s.x, s.y); ctx.lineTo(ex, s.y);
+          ctx.strokeStyle = sg; ctx.lineWidth = 1;
+          ctx.stroke();
+          if (s.alpha <= 0 || s.x < -400 || s.x > W + 400) streaks.splice(i, 1);
+        }
+
+        // Mouse parallax — smooth lerp
+        smX += (tgX - smX) * 0.055;
+        smY += (tgY - smY) * 0.055;
+        heroContent.style.transform = `translate(${smX.toFixed(2)}px,${smY.toFixed(2)}px)`;
+
+        requestAnimationFrame(tick);
+      }
+
+      // ── INIT ──
+      resize();
+      window.addEventListener('resize', resize);
+      requestAnimationFrame(tick);
+      spawnStreak();
+
+      // Word slam-ins
+      setTimeout(() => { document.getElementById('hw1').classList.add('in'); slamFX(); }, 400);
+      setTimeout(() => { document.getElementById('hw2').classList.add('in'); slamFX(); }, 580);
+      setTimeout(() => { document.getElementById('hw3').classList.add('in'); slamFX(); }, 760);
+
+      // Gold bar
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        document.getElementById('heroGoldBar').classList.add('in');
+      }));
+
+      // Ambient bolts — tighter interval for continuous energy
+      (function ambient() {
+        fireBurst(2 + Math.floor(Math.random() * 3));
+        setTimeout(ambient, rand(1400, 3200));
+      })();
+
+    })();
+  </script>
+
+</body>
+</html>
